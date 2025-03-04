@@ -1,5 +1,5 @@
 # Welcome
-The BibTex library is a general-purpose library for working with BibTex files.  It allows the reading and writing of a BibTex file, creating new bibliography entries
+The BibTex library is a general-purpose library for working with BibTex files.  It allows the reading and writing of a BibTex file, editing entries, and creating new bibliography entries
 
 ## History
 ### Original Work
