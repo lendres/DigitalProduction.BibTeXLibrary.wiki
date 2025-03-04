@@ -24,5 +24,5 @@ This library greatly expanded the capabilities of the original library.  It adde
 
 ### This Library
 **[This Library](https://github.com/lendres/DigitalProduction.BibTeXLibrary)**\
-A version of the modified library that updates to newer .Net platforms and is used for a Maui-based BibTeX file manager (see [BibTeX Maui Manager](https://github.com/lendres/BibTex-Manager-Maui)).
+A version of the Bibliography Editor that updates to newer .Net platforms and is used for a Maui-based BibTeX file manager (see [BibTeX Maui Manager](https://github.com/lendres/BibTex-Manager-Maui)).
 
